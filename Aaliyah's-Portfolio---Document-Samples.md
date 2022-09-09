@@ -9,3 +9,5 @@ Creating TABLES inside WIKI
 
 | Name | Address | Cell Number|
 ---|---|---|
+
+![Bird](https://github.com/AaliyahBhag/TechnicalWriting-Aaliyah/blob/main/1200.jfif)
